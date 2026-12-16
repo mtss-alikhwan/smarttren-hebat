@@ -452,7 +452,7 @@
   </div>
 
   <script>
-    const SUPABASE_URL = 'https://hwxqvfcsoyoozmqgxegt.supabase.co/rest/v1/';
+    const SUPABASE_URL = 'https://hwxqvfcsoyoozmqgxegt.supabase.co';
     const SUPABASE_KEY = 'sb_publishable_QtH3lYxfoNA_BEk0d8tDoA_fJvQighk';
     const STORAGE_BUCKET = 'dokumentasi-ibadah';
 
